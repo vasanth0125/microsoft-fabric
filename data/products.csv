@@ -1,0 +1,51 @@
+product_id,product_name,category,price,cost
+PROD001,Wireless Bluetooth Earbuds,Electronics,1999,1100
+PROD002,Smartwatch Ultra 2.0,Electronics,3499,1900
+PROD003,4K LED Smart TV 43 inch,Electronics,28999,19500
+PROD004,Active Noise Cancelling Headphones,Electronics,4999,2800
+PROD005,Gaming Optical Mouse RGB,Electronics,1299,650
+PROD006,Mechanical Gaming Keyboard,Electronics,2799,1500
+PROD007,Fast Power Bank 20000mAh,Electronics,1699,900
+PROD008,Qi Wireless Fast Charger,Electronics,999,450
+PROD009,Full HD Webcam 1080p,Electronics,1899,950
+PROD010,Bluetooth Home Soundbar 120W,Electronics,6499,3900
+PROD011,Portable Bluetooth Speaker 20W,Electronics,2299,1200
+PROD012,Wi-Fi Smart Security Camera,Electronics,2499,1300
+PROD013,Men Slim Fit Denim Jeans,Clothing,1799,750
+PROD014,Men Pure Cotton Casual Shirt,Clothing,1199,480
+PROD015,Women Embroidered Anarkali Kurti,Clothing,1499,600
+PROD016,Unisex Fleece Oversized Hoodie,Clothing,1899,800
+PROD017,Women Handloom Silk Saree,Clothing,3299,1400
+PROD018,Dry-Fit Athletic Gym T-Shirt,Clothing,699,280
+PROD019,Men Formal Slim Fit Trouser,Clothing,1399,580
+PROD020,Classic Washed Denim Jacket,Clothing,2499,1100
+PROD021,Women Cotton Lounge Palazzo Pants,Clothing,799,320
+PROD022,Winter Woolen Knit Cardigan,Clothing,1699,700
+PROD023,Organic Basmati Rice 5kg,Grocery,699,490
+PROD024,Cold Pressed Mustard Oil 1L,Grocery,249,170
+PROD025,Premium Roasted California Almonds 500g,Grocery,549,380
+PROD026,Organic Green Tea Leaves 250g,Grocery,329,200
+PROD027,Pure Himalayan Raw Honey 500g,Grocery,449,280
+PROD028,South Indian Filter Coffee 500g,Grocery,399,250
+PROD029,Whole Wheat Premium Atta 10kg,Grocery,499,360
+PROD030,Premium Jumbo Cashew Nuts 500g,Grocery,599,410
+PROD031,Organic Pure Turmeric Powder 500g,Grocery,189,110
+PROD032,Artisanal Dark Chocolate Box 250g,Grocery,349,190
+PROD033,Digital Air Fryer 4.5L,Home Appliances,5999,3800
+PROD034,Stainless Steel Electric Kettle 1.8L,Home Appliances,1199,650
+PROD035,Induction Cooktop 2000W,Home Appliances,2699,1600
+PROD036,Robotic Vacuum Cleaner with Mop,Home Appliances,18999,12500
+PROD037,Portable Handheld Garment Steamer,Home Appliances,1799,980
+PROD038,Multi-Function Food Processor 750W,Home Appliances,4499,2700
+PROD039,Compact 2-Slice Sandwich Grill,Home Appliances,1299,720
+PROD040,Personal Smoothie Blender 400W,Home Appliances,1999,1100
+PROD041,Instant Storage Water Heater 3L,Home Appliances,3299,2100
+PROD042,Radiant Quartz Room Heater 800W,Home Appliances,1499,850
+PROD043,Genuine Leather Bi-fold Wallet,Accessories,899,380
+PROD044,UV400 Polarized Aviator Sunglasses,Accessories,1299,520
+PROD045,Water Resistant Laptop Backpack 30L,Accessories,1899,850
+PROD046,Insulated Stainless Steel Bottle 1L,Accessories,799,320
+PROD047,Canvas Weekend Travel Duffel Bag,Accessories,1699,700
+PROD048,Anti-Theft Crossbody Sling Bag,Accessories,1099,450
+PROD049,Braided Nylon Fast Charge 3-in-1 Cable,Accessories,499,180
+PROD050,Classic Quartz Analog Watch,Accessories,2199,950
